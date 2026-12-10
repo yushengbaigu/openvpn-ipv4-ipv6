@@ -106,6 +106,9 @@ First, download the script on your server and make it executable:
 
 ```bash
 curl -O https://raw.githubusercontent.com/angristan/openvpn-install/master/openvpn-install.sh
+
+https://raw.githubusercontent.com/yushengbaigu/openvpn-ipv4-ipv6/refs/heads/master/openvpn-install.sh
+
 chmod +x openvpn-install.sh
 ```
 
